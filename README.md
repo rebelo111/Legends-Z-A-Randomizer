@@ -23,6 +23,7 @@ Hold **L** while starting the game to play without mods.
 ## What's randomized
 
 - **Wild Pokémon everywhere:** Wild Zones, outside the zones, dungeon areas and Hyperspace (DLC). Alphas included.
+- **Chaos mode:** every spawn slot gets its own random Pokémon, so each zone has lots of variety (359 different species can show up in the wild).
 - **Trainer teams.** Trainers who Mega Evolve keep their Mega Pokémon.
 - **Legendary and mythical Pokémon** can show up in the wild and on trainer teams.
 
