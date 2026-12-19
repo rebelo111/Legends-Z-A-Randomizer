@@ -4,7 +4,7 @@ Randomizes wild Pokémon and trainer teams in **Pokémon Legends: Z-A**, includi
 
 **Easy to install: unzip it, drag one folder onto your SD card, and play.**
 
-No Trinity Mod Loader, no flatc, no .bat converters, no rebuilding anything. You don't need the dumpster fire that is Trinity Mod Loader or the old Z-A randomizer mod, just one folder.
+No Trinity Mod Loader, no flatc, no .bat converters, no rebuilding anything. You don't need Trinity Mod Loader or the old Z-A randomizer mod, just one folder.
 
 ## Requirements
 
